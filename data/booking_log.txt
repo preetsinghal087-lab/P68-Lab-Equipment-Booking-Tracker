@@ -1,0 +1,1 @@
+# Booking records are appended here automatically by the application.
