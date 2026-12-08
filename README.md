@@ -97,7 +97,7 @@ g++ -std=c++17 -Wall -Wextra -pedantic src/main.cpp -o P68Tracker.exe
 4. Run:
 
 ```bash
-P68Tracker.exe
+./P68Tracker.exe
 ```
 
 ### Linux
